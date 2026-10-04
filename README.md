@@ -1,4 +1,4 @@
-# jer.app
+# aditya-app
 
 A personal link shortener and free file-hosting service, built to run on the
 Cloudflare edge. It's super easy to deploy and requires no API keys.
